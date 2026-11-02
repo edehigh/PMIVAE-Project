@@ -1,0 +1,29 @@
+
+# Python virtual environment
+.venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+
+# Dataset files
+data/
+
+# Generated results
+results/
+
+# VS Code local settings
+.vscode/
+
+# Local backup and spreadsheet
+src/numerical_experiments_backup.py
+Table-NRMS-AE.xlsx
+
+# Preserve the author's Git history locally without uploading it
+authors_code/pmivae/.git_backup/
